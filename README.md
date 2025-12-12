@@ -14,7 +14,7 @@ Download the following CSV files from the HFC Harvard Dataverse:
 
 https://dataverse.harvard.edu/dataverse/hfc
 
-Place the files in a directory called `data/` in the repository root:
+Place the files in your working directory:
 
 - rct-a-prediction-sets.csv
 - rct-a-daily-forecasts.csv
