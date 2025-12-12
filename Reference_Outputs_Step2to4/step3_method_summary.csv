@@ -1,0 +1,6 @@
+method,mean_brier,mean_logloss,mean_ordered_brier,brier_wins,logloss_wins
+GeometricMean,0.351,1.972,0.109,25.667,28.367
+GeometricMeanOfOdds,0.351,1.972,0.109,25.667,28.367
+Median,0.329,1.578,0.112,10.667,11.367
+RawMean,0.294,1.388,0.119,56.0,52.2
+TrimmedMean10pct,0.312,1.479,0.115,3.0,0.7

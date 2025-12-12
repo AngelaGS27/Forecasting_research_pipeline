@@ -1,0 +1,4 @@
+method,mean_brier,mean_logloss,mean_ordered_brier,brier_wins,logloss_wins
+SkillTimeDecayHybridPool,0.151,0.471,0.02,,
+GeometricMean,0.351,1.972,0.109,25.667,28.367
+RawMean,0.294,1.388,0.119,56.0,52.2
